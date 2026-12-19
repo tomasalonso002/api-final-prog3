@@ -6,7 +6,7 @@ class DetalleVentaSerializer(serializers.ModelSerializer):
     class Meta:
         model = DetalleVenta
         fields = [
-            'id', 'venta', 'producto', 'unidades', 'precio_unitario',
+            'id', 'venta', 'producto', 'unidades',
             'created_at', 'is_active'
         ]
         read_only_fields = ['id', 'created_at', 'is_active']

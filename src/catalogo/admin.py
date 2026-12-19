@@ -20,7 +20,6 @@ class MarcaAdmin(admin.ModelAdmin):
 
 @admin.register(Producto)
 class ProductoAdmin(admin.ModelAdmin):
-    list_display = ['id', 'nombre', 'precio_lista', 'is_active', 'destacado', 'marca', 'categoria']
     list_filter = ['is_active', 'destacado', 'marca', 'categoria']
     search_fields = ['nombre']
     ordering = ['-created_at']

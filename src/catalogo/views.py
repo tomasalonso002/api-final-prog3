@@ -62,7 +62,7 @@ class MarcaViewSet(viewsets.ModelViewSet):
             {'detail':'La marca se elimino correctamente'},
             status= status.HTTP_200_OK
         )
-
+              
 class MarcaGetViewSet(viewsets.ReadOnlyModelViewSet):
     queryset = Marca.objects.filter(is_active=True).order_by('nombre')
     serializer_class = MarcaSerializer
